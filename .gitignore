@@ -1,0 +1,6 @@
+dump/
+bak_*
+catalogos-fabrica/
+*.pdf
+*.py
+*.json
